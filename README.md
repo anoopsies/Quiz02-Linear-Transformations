@@ -24,8 +24,8 @@
       <p>1. A linear transformation \(T:\mathbb{R}^2 \to \mathbb{R}^2\) defined by \(T(x,y) = (2x,3y)\) has:</p>
       <input type="radio" name="q1" value="a"> a) Kernel = \(\{(0,0)\}\), Image = \(\mathbb{R}^2\)<br>
       <input type="radio" name="q1" value="b"> b) Kernel = whole \(\mathbb{R}^2\)<br>
-      <input type="radio" name="q1" value="c"> c) Image is 1-dimensional<br>
-      <input type="radio" name="q1" value="d"> d) None of these<br>
+      <input type="radio" name="q1" value="c"> c) 1-dimensional image<br>
+      <input type="radio" name="q1" value="d"> d) 1-dimensional Kernel<br>
     </div>
 
     <div class="question">
@@ -37,15 +37,15 @@
     </div>
 
     <div class="question">
-      <p>3. The transformation \(T: P_2 \to P_2\) defined by \(T(p(x)) = x p(x)\) is:</p>
-      <input type="radio" name="q3" value="a"> a) Non-linear<br>
-      <input type="radio" name="q3" value="b"> b) Linear<br>
+      <p>3. The transformation \(T: P_2[x] \to P_2[x]\) defined by \(T(p(x)) = x p(x)\):</p>
+      <input type="radio" name="q3" value="a"> a) is a Non-linear function<br>
+      <input type="radio" name="q3" value="b"> b) is a Linear tansformation<br>
       <input type="radio" name="q3" value="c"> c) Not defined<br>
-      <input type="radio" name="q3" value="d"> d) None of these<br>
+      <input type="radio" name="q3" value="d"> d) is the integral map<br>
     </div>
 
     <div class="question">
-      <p>4. For the map \(T:\mathbb{R}^3 \to \mathbb{R}^3\), \(T(x,y,z) = (x+y, y+z, x+z)\), the nullity is:</p>
+      <p>4. For the map \(T:\mathbb{R}^3 \to \mathbb{R}^3\), \(T(x,y,z) = (x+y, 0, 0)\), the nullity is:</p>
       <input type="radio" name="q4" value="a"> a) 0<br>
       <input type="radio" name="q4" value="b"> b) 1<br>
       <input type="radio" name="q4" value="c"> c) 2<br>
@@ -70,10 +70,10 @@
 
     <div class="question">
       <p>7. The transformation \(T:\mathbb{R}^2 \to \mathbb{R}^2\), given by \(T(x,y)=(y,x)\), is:</p>
-      <input type="radio" name="q7" value="a"> a) Projection<br>
+      <input type="radio" name="q7" value="a"> a) Projection on x axis<br>
       <input type="radio" name="q7" value="b"> b) Reflection across line \(y=x\)<br>
       <input type="radio" name="q7" value="c"> c) Rotation<br>
-      <input type="radio" name="q7" value="d"> d) Zero map<br>
+      <input type="radio" name="q7" value="d"> d) identity map<br>
     </div>
 
     <div class="question">
@@ -110,9 +110,9 @@
       const answers = {
         q1: "a", // Kernel {0}, image R2
         q2: "b", // sum is linear
-        q3: "b", // linear
-        q4: "b", // nullity = 1
-        q5: "c", // rank = 2
+        q3: "c", // linear
+        q4: "c", // nullity = 2
+        q5: "b", // rank = 1
         q6: "a", // rank-nullity theorem
         q7: "b", // reflection
         q8: "b", // kernel = whole R2
